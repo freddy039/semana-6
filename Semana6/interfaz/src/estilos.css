@@ -1,0 +1,8 @@
+body{font-family:Arial;background:#eef2f5;color:#243447;margin:0}
+main{max-width:380px;margin:70px auto;background:white;padding:30px;border-radius:10px}
+h1{font-size:24px;text-align:center}
+label,input,button{display:block;box-sizing:border-box;width:100%;margin:10px 0}
+input,button{padding:12px;border:1px solid #bac5ce;border-radius:5px}
+button{background:#245a80;color:white;cursor:pointer}
+button:disabled{opacity:.5;cursor:default}
+p{overflow-wrap:anywhere}
